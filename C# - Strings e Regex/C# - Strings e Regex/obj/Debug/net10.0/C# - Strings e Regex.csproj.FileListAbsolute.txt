@@ -1,0 +1,14 @@
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\bin\Debug\net10.0\C# - Strings e Regex.exe
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\bin\Debug\net10.0\C# - Strings e Regex.deps.json
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\bin\Debug\net10.0\C# - Strings e Regex.runtimeconfig.json
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\bin\Debug\net10.0\C# - Strings e Regex.dll
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\bin\Debug\net10.0\C# - Strings e Regex.pdb
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.AssemblyInfo.cs
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.dll
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\refint\C# - Strings e Regex.dll
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.pdb
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\C# - Strings e Regex.genruntimeconfig.cache
+C:\Users\olive\Desktop\C# - Strings e Regex\C# - Strings e Regex\obj\Debug\net10.0\ref\C# - Strings e Regex.dll
